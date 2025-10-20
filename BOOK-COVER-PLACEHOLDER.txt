@@ -1,0 +1,21 @@
+📖 BOOK COVER IMAGE NEEDED
+
+Please add your book cover image here with the name: book-cover.jpg
+
+Recommended specifications:
+- Format: JPG, PNG, or WebP
+- Width: 400-600px (for optimal loading)
+- Aspect ratio: Standard book cover ratio (approximately 2:3)
+- File size: Under 500KB (compress if needed)
+
+Tools to compress images:
+- TinyPNG: https://tinypng.com/
+- Squoosh: https://squoosh.app/
+- ImageOptim (Mac): https://imageoptim.com/
+
+If you use a different filename, update index.html:
+<img src="YOUR-FILENAME.jpg" alt="Lovely Dark & Deep Book Cover" id="bookCover">
+
+---
+
+Current placeholder: The site will show the image placeholder until you add your actual book cover.

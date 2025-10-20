@@ -1,0 +1,30 @@
+COLOR MAPPING - Old to New (Branding Guidelines)
+=================================================
+
+OLD COLOR                 →  NEW COLOR
+--------------------------------------------------
+--gold / --silver         →  --moon-glow (#A9B9C2)
+--bright-gold/silver      →  --bright-moon (#c5d4de)
+--accent-rose             →  --crimson-leaves (#A12E3F)
+--deep-rose               →  --deep-crimson (#7a2838)
+--cream                   →  --typography-silver (#D8D9D5)
+--dark-teal               →  --background-teal (#0D2D33)
+--darker-teal             →  --forest-green (#1F3B38)
+
+NEW ACCENT COLORS:
+------------------
+--floral-blue: #283A52 (for special accents)
+--trim-accent: #4A5E5D (for borders/trim)
+--deer-brown: #8B4E3A (for warm accents)
+
+FONTS:
+------
+Headers: 'Cinzel Decorative' ✓
+Subheaders: 'Lancelot' ✓ (ADDED)
+Body: 'Cormorant Garamond' ✓
+
+SOCIAL HANDLES:
+---------------
+Instagram: @authortjtristan ✓
+TikTok: @authortjtristan ✓
+Goodreads: @authortjtristan ✓

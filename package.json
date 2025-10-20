@@ -1,0 +1,22 @@
+{
+  "name": "lovely-dark-deep",
+  "version": "1.0.0",
+  "description": "Immersive book website for Lovely Dark & Deep by TJ Tristan",
+  "scripts": {
+    "serve": "python -m http.server 8000",
+    "deploy": "firebase deploy --only hosting",
+    "deploy:preview": "firebase hosting:channel:deploy preview",
+    "login": "firebase login",
+    "init": "firebase init hosting"
+  },
+  "keywords": [
+    "book",
+    "three.js",
+    "firebase",
+    "fantasy"
+  ],
+  "author": "TJ Tristan",
+  "license": "ISC",
+  "devDependencies": {},
+  "dependencies": {}
+}

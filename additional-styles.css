@@ -1,0 +1,149 @@
+/* World Section */
+.world-section {
+    padding: 8rem 0;
+    background: rgba(13, 31, 38, 0.95);
+    position: relative;
+    z-index: 10;
+}
+
+.world-section h2 {
+    font-family: 'Cinzel', serif;
+    font-size: clamp(2rem, 4vw, 3rem);
+    color: var(--gold);
+    text-align: center;
+    margin-bottom: 4rem;
+    letter-spacing: 0.1em;
+}
+
+.world-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 2rem;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 2rem;
+}
+
+.world-card {
+    background: linear-gradient(135deg, rgba(109, 61, 71, 0.3) 0%, rgba(26, 61, 71, 0.3) 100%);
+    border: 2px solid rgba(139, 79, 92, 0.4);
+    padding: 2rem;
+    border-radius: 4px;
+    transition: all 0.3s ease;
+}
+
+.world-card:hover {
+    transform: translateY(-8px);
+    border-color: var(--gold);
+    background: linear-gradient(135deg, rgba(139, 79, 92, 0.4) 0%, rgba(26, 61, 71, 0.4) 100%);
+    box-shadow: 0 15px 40px rgba(139, 79, 92, 0.4);
+}
+
+.world-card h3 {
+    font-family: 'Cinzel', serif;
+    font-size: 1.5rem;
+    color: var(--gold);
+    margin-bottom: 1rem;
+    letter-spacing: 0.05em;
+}
+
+.world-card p {
+    color: var(--cream);
+    line-height: 1.8;
+    font-size: 1.05rem;
+}
+
+/* Buy Section Updates */
+.buy-subtitle {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 1.3rem;
+    color: var(--text-light);
+    font-style: italic;
+    margin-bottom: 2rem;
+}
+
+.isbn-info {
+    margin-top: 3rem;
+    padding-top: 2rem;
+    border-top: 1px solid rgba(212, 175, 55, 0.2);
+    font-family: 'Cormorant Garamond', serif;
+    color: var(--text-light);
+}
+
+.isbn-info p {
+    margin: 0.5rem 0;
+    font-size: 0.95rem;
+}
+
+/* Footer Updates */
+footer .container {
+    display: block;
+}
+
+.footer-content {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    flex-wrap: wrap;
+    gap: 3rem;
+}
+
+.footer-left,
+.footer-right {
+    flex: 1;
+    min-width: 250px;
+}
+
+.footer-title {
+    font-family: 'Cinzel', serif;
+    font-size: 1.3rem;
+    color: var(--gold);
+    letter-spacing: 0.1em;
+    margin-bottom: 1rem;
+}
+
+.footer-note {
+    font-size: 0.9rem;
+    font-style: italic;
+    margin-top: 0.5rem;
+    opacity: 0.8;
+}
+
+.footer-heading {
+    font-family: 'Cinzel', serif;
+    font-size: 1.1rem;
+    color: var(--cream);
+    letter-spacing: 0.1em;
+    margin-bottom: 1rem;
+}
+
+.footer-right .social-links {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 0.8rem;
+}
+
+@media (max-width: 768px) {
+    .footer-content {
+        flex-direction: column;
+        text-align: center;
+    }
+    
+    .footer-right .social-links {
+        align-items: center;
+    }
+    
+    .world-grid {
+        grid-template-columns: 1fr;
+    }
+    
+    .features-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 480px) {
+    .features-grid {
+        grid-template-columns: 1fr;
+    }
+}

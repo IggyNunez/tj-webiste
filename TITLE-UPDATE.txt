@@ -1,0 +1,132 @@
+═══════════════════════════════════════════════════════════════
+TITLE ON HERO - UPDATE COMPLETE! ✨
+═══════════════════════════════════════════════════════════════
+
+The title now appears directly ON the hero section, overlaying
+your beautiful book cover in matching Cinzel Decorative font!
+
+═══════════════════════════════════════════════════════════════
+
+✅ WHAT CHANGED:
+
+1. TITLE MOVED TO HERO
+   Before: Title appeared below in separate section
+   After: Title overlays the book cover directly
+   
+2. CINZEL DECORATIVE FONT
+   ✓ "LOVELY DARK & DEEP" uses Cinzel Decorative
+   ✓ Matches your book cover typography perfectly
+   ✓ Large, bold, prominent display
+
+3. AUTHOR NAME ADDED
+   ✓ "TJ TRISTAN" appears below title
+   ✓ Elegant Cinzel font
+   ✓ Uppercase, letter-spaced
+
+4. ENHANCED SHADOWS
+   ✓ Heavy drop shadows for readability
+   ✓ Multiple shadow layers for depth
+   ✓ Text glows with rose and gold
+
+5. ANIMATION SEQUENCE
+   ✓ "LOVELY" fades in first
+   ✓ "DARK" appears second (0.3s delay)
+   ✓ "& DEEP" appears third (0.6s delay)
+   ✓ "TJ TRISTAN" appears (0.9s delay)
+   ✓ Scroll indicator last (1.2s delay)
+
+═══════════════════════════════════════════════════════════════
+
+🎨 HERO SECTION NOW SHOWS:
+
+┌─────────────────────────────────────┐
+│                                     │
+│      [BOOK COVER BACKGROUND]        │
+│                                     │
+│          LOVELY                     │
+│          DARK                       │
+│          & DEEP                     │
+│                                     │
+│         TJ TRISTAN                  │
+│                                     │
+│                                     │
+│      Scroll to Discover             │
+│              ↓                      │
+└─────────────────────────────────────┘
+
+═══════════════════════════════════════════════════════════════
+
+🔤 TYPOGRAPHY DETAILS:
+
+HERO TITLE:
+Font: Cinzel Decorative
+Weight: 900 (Black)
+Size: 4rem - 11rem (responsive)
+Letter-spacing: 0.15em
+Colors:
+  - LOVELY: Cream (#e8dfd0)
+  - DARK: Rose (#8b4f5c) 
+  - & DEEP: Gold (#d4af37)
+
+AUTHOR NAME:
+Font: Cinzel
+Size: 1.2rem - 2rem (responsive)
+Letter-spacing: 0.25em
+Color: Cream (#e8dfd0)
+Style: Uppercase
+
+═══════════════════════════════════════════════════════════════
+
+💡 DESIGN FEATURES:
+
+✓ Text is fully readable with dark overlay
+✓ Heavy shadows prevent text from blending with cover
+✓ Rose and gold glows match cover colors
+✓ Staggered animations create elegant reveal
+✓ Mobile responsive with adjusted sizing
+✓ Parallax scroll effect on background
+
+═══════════════════════════════════════════════════════════════
+
+📱 RESPONSIVE SIZING:
+
+Desktop (>968px):
+- Title: Up to 11rem
+- Author: Up to 2rem
+
+Tablet (768-968px):
+- Title: Up to 7rem
+- Author: Up to 1.5rem
+- Reduced letter-spacing
+
+Mobile (<768px):
+- Title: Minimum 2.5rem
+- Author: Minimum 1rem
+- Optimized for small screens
+
+═══════════════════════════════════════════════════════════════
+
+✨ WHAT IT LOOKS LIKE:
+
+The title "LOVELY DARK & DEEP" now appears dramatically
+over your book cover in the same elegant decorative font
+as the cover itself!
+
+The text has:
+- Heavy shadows for contrast
+- Rose/gold glows matching the cover
+- Staggered fade-in animation
+- Perfect readability
+
+═══════════════════════════════════════════════════════════════
+
+🚀 TO VIEW:
+
+Just open: D:\lovely-dark-deep\index.html
+
+You'll see the title appear directly on your gorgeous
+book cover in matching typography! 
+
+═══════════════════════════════════════════════════════════════
+
+Perfect match to your professional cover design! 🌟

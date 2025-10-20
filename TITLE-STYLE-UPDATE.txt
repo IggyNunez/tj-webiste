@@ -1,0 +1,89 @@
+═══════════════════════════════════════════════════════════════
+TITLE STYLE UPDATE - MATCHES FOOTER! ✨
+═══════════════════════════════════════════════════════════════
+
+The title in the second section now matches the footer's
+elegant style with "Lovely Dark & Deep" (proper L's)!
+
+═══════════════════════════════════════════════════════════════
+
+✅ WHAT CHANGED:
+
+BEFORE:
+LOVELY
+DARK  
+& DEEP
+(All caps, separate lines, multiple colors)
+
+AFTER:
+Lovely Dark & Deep
+(Proper case, single line, elegant gold)
+
+═══════════════════════════════════════════════════════════════
+
+🎨 NEW STYLING:
+
+Font: Cinzel Decorative
+Weight: 700 (Bold, not Black)
+Size: 3rem - 6rem (responsive)
+Letter-spacing: 0.12em
+Color: Gold (#d4af37)
+Style: Single line, proper capitalization
+
+MATCHES FOOTER EXACTLY:
+✓ Same font family
+✓ Same decorative style
+✓ Same elegant presentation
+✓ "Lovely Dark & Deep" with L's capitalized
+
+═══════════════════════════════════════════════════════════════
+
+📝 COMPARISON:
+
+HERO (First Section):
+LOVELY
+DARK
+& DEEP
+(Bold display style, overlays cover)
+
+TITLE SECTION (Second Section):
+Lovely Dark & Deep
+(Elegant, matches footer)
+
+FOOTER:
+Lovely Dark & Deep
+(Same style as title section)
+
+═══════════════════════════════════════════════════════════════
+
+✨ VISUAL HIERARCHY:
+
+1. HERO TITLE (on cover)
+   - Large dramatic display
+   - All caps for impact
+   - Multi-line layout
+   
+2. SECTION TITLE
+   - Elegant refinement
+   - Proper case
+   - Single line
+   - Matches footer ✓
+
+3. FOOTER TITLE
+   - Same elegant style
+   - Consistent branding
+   - Professional
+
+═══════════════════════════════════════════════════════════════
+
+🎯 RESULT:
+
+The title section now has a more refined, elegant look that
+perfectly matches your footer. The "Lovely Dark & Deep" text
+appears in beautiful Cinzel Decorative with proper 
+capitalization on the L's, creating a cohesive, professional
+design throughout the site!
+
+═══════════════════════════════════════════════════════════════
+
+Open index.html to see the elegant new title! 🌟
